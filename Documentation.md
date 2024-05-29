@@ -22,16 +22,16 @@ We showed the sentence surface area to signify that we are calculating surface a
 
 Now we are going to do the same thing for volume, but change some things.
 
-`show(volume - )
+`show(volume - )`
 
-var(vol = vsph(_r))
+`var(vol = vsph(_r))`
 
-show(_vol)`
+`show(_vol)`
 
 When running it with ./pi sphere.pi it lookes like this -
 
-Diameter? **30**
-surface area - 
-2827.4334
-volume - 
-14137.1669
+`Diameter? **30**`
+`surface area - `
+`2827.4334`
+`volume - `
+`14137.1669`
