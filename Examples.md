@@ -39,7 +39,7 @@ show(_vol)
 When running it with `./pi sphere.pi` it lookes like this -
 
 ```
-Diameter? **30**
+Diameter? 30
 
 surface area - 
 
@@ -65,7 +65,7 @@ show(volume - _vol)
 When running it it lookes like this -
 
 ```
-Diameter? **30**
+Diameter? 30
 
 surface area - 2827.4334
 
@@ -115,7 +115,7 @@ The first parameter in the `call()` function is the name of the function, and th
 Now we run it -
 
 ```
-Diameter? **30**
+Diameter? 30
 
 surface area - 2827.4334
 
