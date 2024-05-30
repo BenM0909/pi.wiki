@@ -24,7 +24,7 @@ var(sa = sasph(_r))
 show(_sa)
 ```
 
-We showed the sentence surface area to signify that we are calculating surface area, which is not necessary. Next we created a variable called `sa` that uses the `sasph()` function to find the surface area of the circle. We then used show to print out the value of `sa`.
+We showed the sentence surface area to signify that we are calculating surface area, which is not necessary. Next we created a variable called `sa` that uses the `sasph()` function to find the surface area of the sphere. We then used show to print out the value of `sa`.
 
 Now we are going to do the same thing for volume, but change some things.
 
