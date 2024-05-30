@@ -65,8 +65,34 @@ When making a function you need two parts, the initiator, and the ending.
 `func(surarea, rad)`
 
 `var(sa = sasph(_rad))`
+
 `show(surface area - _sa)`
 
 `endfunc`
 
-The `func()` tag creates a function, and the `endfunc` tag ends one
+The `func()` tag creates a function, and the `endfunc` tag ends one. The first parameter in the `func()` tag is the name of the function, and the second is a argument, which acts like a variable, and you can use in your function. Then the rest is the same, except for the part where we change `_r` to `_rad`, which is our argument in this function. Lets do the same for volume.
+
+`func(volu, rad)`
+
+`var(vol = vsph(_rad))`
+
+`show(volume - _vol)`
+
+`endfunc`
+
+Now that we have improved our script, let's run it...
+
+Nothing happens.
+
+That is because we didn't call these functions. Let's call them using the `call()` function.
+
+```
+call(surarea, _r)
+
+call(volu, _r)
+```
+
+The first parameter in the `call()` function is the name of the function, and the second is the variable `r` that we are passing in as the argument.
+
+Now we run it -
+
