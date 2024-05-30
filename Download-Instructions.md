@@ -1,0 +1,1 @@
+When downloading, please in your terminal type ```python3 cli.py```. This will satisfy all requirements for pi to run.
